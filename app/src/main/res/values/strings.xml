@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MadhuMarga</string>
+    <string name="hive_management">Hive Management</string>
+    <string name="add_hive">Add Hive</string>
+    <string name="hive_details">Hive Details</string>
+    <string name="honey_tracking">Honey Tracking</string>
+    <string name="suggestions">Smart Suggestions</string>
+    <string name="no_hives">No hives added yet. Tap + to get started!</string>
+</resources>

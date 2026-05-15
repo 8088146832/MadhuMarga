@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_hive">Add Hive</string>
+    <string name="app_name">MadhuMarga</string>
+    <string name="hive_details">Hive Details</string>
+    <string name="hive_management">Hive Management</string>
+    <string name="honey_tracking">Honey Tracking</string>
+    <string name="no_hives">No hives added yet. Tap + to get started!</string>
+    <string name="suggestions">Smart Suggestions</string>
+    <style name="Theme.MadhuMarga" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

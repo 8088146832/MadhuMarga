@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+mipmap ic_launcher
+mipmap ic_launcher_round
+string add_hive
+string app_name
+string hive_details
+string hive_management
+string honey_tracking
+string no_hives
+string suggestions
+style Theme.MadhuMarga
